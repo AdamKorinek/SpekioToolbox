@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace Celeste.Mod.SpekioToolbox
+﻿namespace Celeste.Mod.SpekioToolbox
 {
     class SpekioToolboxSession : EverestModuleSession
     {

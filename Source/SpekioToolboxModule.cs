@@ -1,6 +1,4 @@
 ﻿using System;
-using Microsoft.Xna.Framework;
-using Celeste.Mod.SpekioToolbox;
 using Monocle;
 
 namespace Celeste.Mod.SpekioToolbox

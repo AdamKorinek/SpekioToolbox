@@ -1,16 +1,4 @@
-﻿using System.Reflection;
-using System;
-using System.Collections;
-using Celeste;
-using Celeste.Mod;
-using IL.Celeste;
-using MonoMod.Cil;
-using MonoMod.Utils;
-using On.Celeste;
-using Microsoft.Xna.Framework;
-using Monocle;
-
-namespace Celeste.Mod.SpekioToolbox
+﻿namespace Celeste.Mod.SpekioToolbox
 {
     class SpekioToolboxHooks
     {
