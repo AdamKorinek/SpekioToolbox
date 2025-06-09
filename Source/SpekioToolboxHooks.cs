@@ -1,19 +1,20 @@
 ﻿namespace Celeste.Mod.SpekioToolbox;
 
-class SpekioToolboxHooks
+internal class SpekioToolboxHooks
 {
-    public static void Load()
+    private const string LogId = $"{nameof(SpekioToolbox)}/{nameof(SpekioToolboxHooks)}";
+
+    internal static void Load()
     {
-        //Logger.Log("SPEKIOTOOLBOX.Hooks", "Load() Start");
+        Logger.Debug(LogId, "Load() Start");
         On.Celeste.DashBlock.Break_Vector2_Vector2_bool_bool += LinkedDashBlock.Break;
-        //Logger.Log("SPEKIOTOOLBOX.Hooks", "Load() Finish");
+        Logger.Debug(LogId, "Load() Finish");
     }
 
-    public static void Unload()
+    internal static void Unload()
     {
-        //Logger.Log("SPEKIOTOOLBOX.Hooks", "Unload() Start");
+        Logger.Debug(LogId, "Unload() Start");
         On.Celeste.DashBlock.Break_Vector2_Vector2_bool_bool -= LinkedDashBlock.Break;
-        //sLogger.Log("SPEKIOTOOLBOX.Hooks", "Unload() Finish");
+        Logger.Debug(LogId, "Unload() Finish");
     }
-
 }
