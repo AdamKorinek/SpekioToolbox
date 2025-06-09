@@ -1,7 +1,5 @@
-﻿namespace Celeste.Mod.SpekioToolbox
-{
-    class SpekioToolboxSession : EverestModuleSession
-    {
-    }
-}
+﻿namespace Celeste.Mod.SpekioToolbox;
 
+class SpekioToolboxSession : EverestModuleSession
+{
+}
