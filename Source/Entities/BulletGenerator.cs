@@ -125,7 +125,7 @@ public class BulletGenerator : Shooter
 		//Logger.Log("SPEKIOTOOLBOX.BulletGenerator", "Creating AimingCannon sprite: " + "aiming_cannon_" + cannonStyle);
 		if (showSprite)
 		{
-			sprite = SpekioToolboxModule.SpriteBank.Create("bullet_generator_" + cannonStyle);
+			sprite = GFX.SpriteBank.Create("bullet_generator_" + cannonStyle);
 			sprite.CenterOrigin();
 			Add(sprite);
 		}

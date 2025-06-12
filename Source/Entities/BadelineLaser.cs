@@ -54,7 +54,7 @@ public class BadelineLaser : Entity
 			base.Remove(beamStartSprite);
 		}
 
-		base.Add(this.beamSprite = SpekioToolboxModule.SpriteBank.Create("badeline_beam_" + color));
+		base.Add(this.beamSprite = GFX.SpriteBank.Create("badeline_beam_" + color));
 		this.beamSprite.OnLastFrame = delegate (string anim)
 		{
 			if (anim == "shoot")
@@ -62,7 +62,7 @@ public class BadelineLaser : Entity
 				this.Destroy();
 			}
 		};
-		base.Add(this.beamStartSprite = SpekioToolboxModule.SpriteBank.Create("badeline_beam_start_" + color));
+		base.Add(this.beamStartSprite = GFX.SpriteBank.Create("badeline_beam_start_" + color));
 		this.beamSprite.Visible = false;
 		SetParticleColor();
 		this.beamSprite.Play("charge", false, false);

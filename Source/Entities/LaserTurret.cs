@@ -72,11 +72,11 @@ public class LaserTurret : Solid
 	private void InitializeSprite()
 	{
 		//Logger.Log("SPEKIOTOOLBOX.LaserTurret", "Creating laser turret sprite: " + "laser_turret_" + laserColor);
-		sprite = SpekioToolboxModule.SpriteBank.Create("laser_turret_" + laserColor);
+		sprite = GFX.SpriteBank.Create("laser_turret_" + laserColor);
 		sprite.CenterOrigin();
 		Add(sprite);
 		//Logger.Log("SPEKIOTOOLBOX.LaserTurret", "Creating laser turret charge sprite: " + "laser_turret_charge_" + laserColor);
-		chargeSprite = SpekioToolboxModule.SpriteBank.Create("laser_turret_charge_" + laserColor);
+		chargeSprite = GFX.SpriteBank.Create("laser_turret_charge_" + laserColor);
 		chargeSprite.CenterOrigin();
 		chargeSprite.Y += 6;
 		Add(chargeSprite);

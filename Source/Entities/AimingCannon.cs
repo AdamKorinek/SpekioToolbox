@@ -110,10 +110,10 @@ public class AimingCannon : Shooter
 	private void InitializeSprite()
 	{
 		//Logger.Log("SPEKIOTOOLBOX.AimingCannon", "Creating AimingCannon sprite: " + "aiming_cannon_" + cannonStyle);
-		sprite = SpekioToolboxModule.SpriteBank.Create("aiming_cannon_" + cannonStyle);
+		sprite = GFX.SpriteBank.Create("aiming_cannon_" + cannonStyle);
 		sprite.CenterOrigin();
 		Add(sprite);
-		sprite2 = SpekioToolboxModule.SpriteBank.Create("aiming_cannon_gunbarrel_" + cannonStyle);
+		sprite2 = GFX.SpriteBank.Create("aiming_cannon_gunbarrel_" + cannonStyle);
 		Add(sprite2);
 	}
 

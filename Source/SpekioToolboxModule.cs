@@ -1,13 +1,10 @@
-﻿using Monocle;
-
-namespace Celeste.Mod.SpekioToolbox;
+﻿namespace Celeste.Mod.SpekioToolbox;
 
 public class SpekioToolboxModule : EverestModule
 {
     private const string LogId = $"{nameof(SpekioToolbox)}/{nameof(SpekioToolboxModule)}";
 
     public static SpekioToolboxModule Instance { get; private set; }
-    public static SpriteBank SpriteBank { get; private set; }
 
     public SpekioToolboxModule()
     {
@@ -31,11 +28,5 @@ public class SpekioToolboxModule : EverestModule
     {
         //Logger.Debug(LogId, "Module Unload()");
         SpekioToolboxHooks.Unload();
-    }
-
-    public override void LoadContent(bool firstLoad)
-    {
-        base.LoadContent(firstLoad);
-        SpriteBank = new SpriteBank(GFX.Game, "Graphics/SpekioToolbox/SpekioToolboxSprites.xml");
     }
 }

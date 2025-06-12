@@ -97,7 +97,7 @@ public class Cannon : Shooter
 	private void InitializeSprite()
 	{
 		//Logger.Log("SPEKIOTOOLBOX.Cannon", "Creating cannon sprite: " + "cannon_" + direction + "_" + cannonColor);
-		sprite = SpekioToolboxModule.SpriteBank.Create("cannon_" + direction + "_" + cannonStyle);
+		sprite = GFX.SpriteBank.Create("cannon_" + direction + "_" + cannonStyle);
 		sprite.CenterOrigin();
 		Add(sprite);
 	}

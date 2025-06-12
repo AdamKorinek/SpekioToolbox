@@ -107,7 +107,7 @@ public class BadelineShot : Entity
 		{
 			case "blue":
 			case "badeline blue":
-				sprite = SpekioToolboxModule.SpriteBank.Create("badeline_projectile_blue");
+				sprite = GFX.SpriteBank.Create("badeline_projectile_blue");
 				P_Trail.Color = Calc.HexToColor("cedfff");
 				P_Trail.Color2 = Calc.HexToColor("4fa0ff");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
@@ -115,7 +115,7 @@ public class BadelineShot : Entity
 				break;
 			case "green":
 			case "badeline green":
-				sprite = SpekioToolboxModule.SpriteBank.Create("badeline_projectile_green");
+				sprite = GFX.SpriteBank.Create("badeline_projectile_green");
 				P_Trail.Color = Calc.HexToColor("d3ffc7");
 				P_Trail.Color2 = Calc.HexToColor("3ebe00");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
@@ -123,7 +123,7 @@ public class BadelineShot : Entity
 				break;
 			case "yellow":
 			case "badeline yellow":
-				sprite = SpekioToolboxModule.SpriteBank.Create("badeline_projectile_yellow");
+				sprite = GFX.SpriteBank.Create("badeline_projectile_yellow");
 				P_Trail.Color = Calc.HexToColor("e6e2b9");
 				P_Trail.Color2 = Calc.HexToColor("e6c747");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
@@ -131,7 +131,7 @@ public class BadelineShot : Entity
 				break;
 			case "gray":
 			case "badeline gray":
-				sprite = SpekioToolboxModule.SpriteBank.Create("badeline_projectile_gray");
+				sprite = GFX.SpriteBank.Create("badeline_projectile_gray");
 				P_Trail.Color = Calc.HexToColor("e7e7e7");
 				P_Trail.Color2 = Calc.HexToColor("a7a7a7");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
@@ -139,7 +139,7 @@ public class BadelineShot : Entity
 				break;
 			case "purple":
 			case "badeline purple":
-				sprite = SpekioToolboxModule.SpriteBank.Create("badeline_projectile_purple");
+				sprite = GFX.SpriteBank.Create("badeline_projectile_purple");
 				P_Trail.Color = Calc.HexToColor("eaceff");
 				P_Trail.Color2 = Calc.HexToColor("9f4fff");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
@@ -147,7 +147,7 @@ public class BadelineShot : Entity
 				break;
 			case "red":
 			case "badeline red":
-				sprite = SpekioToolboxModule.SpriteBank.Create("badeline_projectile_red");
+				sprite = GFX.SpriteBank.Create("badeline_projectile_red");
 				P_Trail.Color = Calc.HexToColor("ffced5");
 				P_Trail.Color2 = Calc.HexToColor("ff4f7d");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
@@ -155,49 +155,49 @@ public class BadelineShot : Entity
 				break;
 
 			case "simple blue":
-				sprite = SpekioToolboxModule.SpriteBank.Create("simple_projectile_blue");
+				sprite = GFX.SpriteBank.Create("simple_projectile_blue");
 				P_Trail.Color = Calc.HexToColor("cedfff");
 				P_Trail.Color2 = Calc.HexToColor("4fa0ff");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
 				origParticleOffset = particleOffset = default;
 				break;
 			case "simple green":
-				sprite = SpekioToolboxModule.SpriteBank.Create("simple_projectile_green");
+				sprite = GFX.SpriteBank.Create("simple_projectile_green");
 				P_Trail.Color = Calc.HexToColor("d3ffc7");
 				P_Trail.Color2 = Calc.HexToColor("3ebe00");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
 				origParticleOffset = particleOffset = default;
 				break;
 			case "simple yellow":
-				sprite = SpekioToolboxModule.SpriteBank.Create("simple_projectile_yellow");
+				sprite = GFX.SpriteBank.Create("simple_projectile_yellow");
 				P_Trail.Color = Calc.HexToColor("e6e2b9");
 				P_Trail.Color2 = Calc.HexToColor("e6c747");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
 				origParticleOffset = particleOffset = default;
 				break;
 			case "simple gray":
-				sprite = SpekioToolboxModule.SpriteBank.Create("simple_projectile_gray");
+				sprite = GFX.SpriteBank.Create("simple_projectile_gray");
 				P_Trail.Color = Calc.HexToColor("e7e7e7");
 				P_Trail.Color2 = Calc.HexToColor("a7a7a7");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
 				origParticleOffset = particleOffset = default;
 				break;
 			case "simple purple":
-				sprite = SpekioToolboxModule.SpriteBank.Create("simple_projectile_purple");
+				sprite = GFX.SpriteBank.Create("simple_projectile_purple");
 				P_Trail.Color = Calc.HexToColor("eaceff");
 				P_Trail.Color2 = Calc.HexToColor("9f4fff");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
 				origParticleOffset = particleOffset = default;
 				break;
 			case "simple red":
-				sprite = SpekioToolboxModule.SpriteBank.Create("simple_projectile_red");
+				sprite = GFX.SpriteBank.Create("simple_projectile_red");
 				P_Trail.Color = Calc.HexToColor("ffced5");
 				P_Trail.Color2 = Calc.HexToColor("ff4f7d");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
 				origParticleOffset = particleOffset = default;
 				break;
 			case "ring orange":
-				sprite = SpekioToolboxModule.SpriteBank.Create("ring_projectile_orange");
+				sprite = GFX.SpriteBank.Create("ring_projectile_orange");
 				P_Trail.Color = Calc.HexToColor("ff7d00");
 				P_Trail.Color2 = Calc.HexToColor("ffcd00");
 				base.Collider = new ColliderList(new Collider[]
@@ -207,7 +207,7 @@ public class BadelineShot : Entity
 				origParticleOffset = particleOffset = new Vector2(6, 0);
 				break;
 			case "ring pink":
-				sprite = SpekioToolboxModule.SpriteBank.Create("ring_projectile_pink");
+				sprite = GFX.SpriteBank.Create("ring_projectile_pink");
 				P_Trail.Color = Calc.HexToColor("ff00c6");
 				P_Trail.Color2 = Calc.HexToColor("de00ff");
 				base.Collider = new ColliderList(new Collider[]
@@ -217,7 +217,7 @@ public class BadelineShot : Entity
 				origParticleOffset = particleOffset = new Vector2(6, 0);
 				break;
 			case "ring green":
-				sprite = SpekioToolboxModule.SpriteBank.Create("ring_projectile_green");
+				sprite = GFX.SpriteBank.Create("ring_projectile_green");
 				P_Trail.Color = Calc.HexToColor("00ff00");
 				P_Trail.Color2 = Calc.HexToColor("00FF94");
 				base.Collider = new ColliderList(new Collider[]
@@ -227,7 +227,7 @@ public class BadelineShot : Entity
 				origParticleOffset = particleOffset = new Vector2(6, 0);
 				break;
 			case "ring blue":
-				sprite = SpekioToolboxModule.SpriteBank.Create("ring_projectile_blue");
+				sprite = GFX.SpriteBank.Create("ring_projectile_blue");
 				P_Trail.Color = Calc.HexToColor("cedfff");
 				P_Trail.Color2 = Calc.HexToColor("4fa0ff");
 				base.Collider = new ColliderList(new Collider[]
@@ -237,7 +237,7 @@ public class BadelineShot : Entity
 				particleOffset = new Vector2(6, 0);
 				break;
 			case "ring gray":
-				sprite = SpekioToolboxModule.SpriteBank.Create("ring_projectile_gray");
+				sprite = GFX.SpriteBank.Create("ring_projectile_gray");
 				P_Trail.Color = Calc.HexToColor("e7e7e7");
 				P_Trail.Color2 = Calc.HexToColor("a7a7a7");
 				base.Collider = new ColliderList(new Collider[]
@@ -247,7 +247,7 @@ public class BadelineShot : Entity
 				origParticleOffset = particleOffset = new Vector2(6, 0);
 				break;
 			case "ring red":
-				sprite = SpekioToolboxModule.SpriteBank.Create("ring_projectile_red");
+				sprite = GFX.SpriteBank.Create("ring_projectile_red");
 				P_Trail.Color = Calc.HexToColor("ffced5");
 				P_Trail.Color2 = Calc.HexToColor("ff4f7d");
 				base.Collider = new ColliderList(new Collider[]
@@ -258,42 +258,42 @@ public class BadelineShot : Entity
 				break;
 
 			case "fireball blue":
-				sprite = SpekioToolboxModule.SpriteBank.Create("fireball_projectile_blue");
+				sprite = GFX.SpriteBank.Create("fireball_projectile_blue");
 				P_Trail.Color = Calc.HexToColor("cedfff");
 				P_Trail.Color2 = Calc.HexToColor("4fa0ff");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
 				origParticleOffset = particleOffset = new Vector2(4, 0);
 				break;
 			case "fireball red":
-				sprite = SpekioToolboxModule.SpriteBank.Create("fireball_projectile_red");
+				sprite = GFX.SpriteBank.Create("fireball_projectile_red");
 				P_Trail.Color = Calc.HexToColor("ffced5");
 				P_Trail.Color2 = Calc.HexToColor("ff4f7d");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
 				origParticleOffset = particleOffset = new Vector2(4, 0);
 				break;
 			case "fireball green":
-				sprite = SpekioToolboxModule.SpriteBank.Create("fireball_projectile_green");
+				sprite = GFX.SpriteBank.Create("fireball_projectile_green");
 				P_Trail.Color = Calc.HexToColor("00ff00");
 				P_Trail.Color2 = Calc.HexToColor("00FF94");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
 				origParticleOffset = particleOffset = new Vector2(4, 0);
 				break;
 			case "fireball yellow":
-				sprite = SpekioToolboxModule.SpriteBank.Create("fireball_projectile_yellow");
+				sprite = GFX.SpriteBank.Create("fireball_projectile_yellow");
 				P_Trail.Color = Calc.HexToColor("e6e2b9");
 				P_Trail.Color2 = Calc.HexToColor("e6c747");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
 				origParticleOffset = particleOffset = new Vector2(4, 0);
 				break;
 			case "fireball gray":
-				sprite = SpekioToolboxModule.SpriteBank.Create("fireball_projectile_gray");
+				sprite = GFX.SpriteBank.Create("fireball_projectile_gray");
 				P_Trail.Color = Calc.HexToColor("e7e7e7");
 				P_Trail.Color2 = Calc.HexToColor("a7a7a7");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
 				origParticleOffset = particleOffset = new Vector2(4, 0);
 				break;
 			case "fireball purple":
-				sprite = SpekioToolboxModule.SpriteBank.Create("fireball_projectile_purple");
+				sprite = GFX.SpriteBank.Create("fireball_projectile_purple");
 				P_Trail.Color = Calc.HexToColor("eaceff");
 				P_Trail.Color2 = Calc.HexToColor("9f4fff");
 				base.Collider = new Hitbox(4f, 4f, -2f, -2f);
