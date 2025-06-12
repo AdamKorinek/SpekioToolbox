@@ -23,13 +23,13 @@ public class SpekioToolboxModule : EverestModule
 
     public override void Load()
     {
-        Logger.Debug(LogId, "Module Load()");
+        //Logger.Debug(LogId, "Module Load()");
         SpekioToolboxHooks.Load();
     }
 
     public override void Unload()
     {
-        Logger.Debug(LogId, "Module Unload()");
+        //Logger.Debug(LogId, "Module Unload()");
         SpekioToolboxHooks.Unload();
     }
 

@@ -6,15 +6,15 @@ internal class SpekioToolboxHooks
 
     internal static void Load()
     {
-        Logger.Debug(LogId, "Load() Start");
+        //Logger.Debug(LogId, "Load() Start");
         On.Celeste.DashBlock.Break_Vector2_Vector2_bool_bool += LinkedDashBlock.Break;
-        Logger.Debug(LogId, "Load() Finish");
+        //Logger.Debug(LogId, "Load() Finish");
     }
 
     internal static void Unload()
     {
-        Logger.Debug(LogId, "Unload() Start");
+        //Logger.Debug(LogId, "Unload() Start");
         On.Celeste.DashBlock.Break_Vector2_Vector2_bool_bool -= LinkedDashBlock.Break;
-        Logger.Debug(LogId, "Unload() Finish");
+        //Logger.Debug(LogId, "Unload() Finish");
     }
 }
