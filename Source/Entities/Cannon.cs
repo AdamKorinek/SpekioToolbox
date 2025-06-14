@@ -16,7 +16,6 @@ public class Cannon : Shooter
 	public Sprite sprite;
 	public Shaker shaker;
 
-
 	public Cannon(EntityData data, Vector2 offset) : base(data,data.Position + offset, 16f, 16f, true)
 	{
 		//Logger.Log("SPEKIOTOOLBOX.Cannon", "Constructor");
@@ -183,14 +182,8 @@ public class Cannon : Shooter
 			}
 			cooldownTimer -= Engine.DeltaTime;
 
+			sprite.Position = shaker.Value;
 		}
-	}
-	public override void Render()
-	{
-		base.Render();
-		sprite.DrawSimpleOutline();
-		Vector2 vector = new Vector2(Math.Sign(shaker.Value.X), Math.Sign(shaker.Value.Y));
-		sprite.DrawSubrect(Vector2.Zero + vector, new Rectangle(0, 0, (int)sprite.Width, (int)sprite.Height));
 	}
 
 	private void Shoot()
