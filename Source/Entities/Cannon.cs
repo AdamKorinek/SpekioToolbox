@@ -171,19 +171,19 @@ public class Cannon : Shooter
 			}
 		}
 
-		if (activated)
-		{
-			if (cooldownTimer - Engine.DeltaTime <= 0f)
-			{
-				shootingThisFrame = true;
-				Shoot();
-				cooldownTimer += cooldowns[cooldownIndex];
-				cooldownIndex = (cooldownIndex + 1) % cooldowns.Length;
-			}
-			cooldownTimer -= Engine.DeltaTime;
+		if (!activated)
+			return;
 
-			sprite.Position = shaker.Value;
+		if (cooldownTimer - Engine.DeltaTime <= 0f)
+		{
+			shootingThisFrame = true;
+			Shoot();
+			cooldownTimer += cooldowns[cooldownIndex];
+			cooldownIndex = (cooldownIndex + 1) % cooldowns.Length;
 		}
+		cooldownTimer -= Engine.DeltaTime;
+
+		sprite.Position = shaker.Value;
 	}
 
 	private void Shoot()
