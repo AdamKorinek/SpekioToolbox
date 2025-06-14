@@ -175,6 +175,11 @@ public class Cannon : Shooter
 			return;
 
 		cooldownTimer -= Engine.DeltaTime;
+
+		// play shoot animation 5 frames before, if there is one defined
+		if (sprite.Has("shoot") && cooldownTimer <= 5 * Engine.DeltaTime)
+			sprite.Play("shoot", sprite.CurrentAnimationFrame > 1);
+
 		if (cooldownTimer <= 0f)
 		{
 			shootingThisFrame = true;
@@ -192,7 +197,8 @@ public class Cannon : Shooter
 		shootingThisFrame = true;
 		PlayShotSound();
 		SetTarget();
-		shaker.ShakeFor(.2f, false);
+		if (!sprite.Has("shoot"))
+			shaker.ShakeFor(.2f, false);
 		level.Add(Engine.Pooler.Create<BadelineShot>().Init(this, 0));
 	}
 }
