@@ -1,0 +1,6 @@
+- Name: Spekio's Toolbox
+  Version: 1.5.0
+  DLL: bin/SpekioToolbox.dll
+  Dependencies:
+    - Name: Everest
+      Version: 1.6129.0

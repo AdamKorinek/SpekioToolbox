@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Sprites>
+<!--Cannons-->
+	<cannon_left_gray path="objects/SpekioToolbox/cannons/cannonGray/" start="on">
+		<Center />
+		<Loop id="on" path="cannon_left_on" frames="0" />
+		<Loop id="off" path="cannon_left_off" frames="0" />
+	</cannon_left_gray>
+	
+	<cannon_right_gray path="objects/SpekioToolbox/cannons/cannonGray/" start="on">
+		<Center />
+		<Loop id="on" path="cannon_right_on" frames="0" />
+		<Loop id="off" path="cannon_right_off" frames="0" />
+	</cannon_right_gray>
+	
+	<cannon_up_gray path="objects/SpekioToolbox/cannons/cannonGray/" start="on">
+		<Center />
+		<Loop id="on" path="cannon_up_on" frames="0" />
+		<Loop id="off" path="cannon_up_off" frames="0" />
+	</cannon_up_gray>
+	
+	<cannon_down_gray path="objects/SpekioToolbox/cannons/cannonGray/" start="on">
+		<Center />
+		<Loop id="on" path="cannon_down_on" frames="0" />
+		<Loop id="off" path="cannon_down_off" frames="0" />
+	</cannon_down_gray>
+	
+	<cannon_left_purple path="objects/SpekioToolbox/cannons/cannonPurple/" start="on">
+		<Center />
+		<Loop id="on" path="cannon_left_on" frames="0" />
+		<Loop id="off" path="cannon_left_off" frames="0" />
+	</cannon_left_purple>
+	
+	<cannon_right_purple path="objects/SpekioToolbox/cannons/cannonPurple/" start="on">
+		<Center />
+		<Loop id="on" path="cannon_right_on" frames="0" />
+		<Loop id="off" path="cannon_right_off" frames="0" />
+	</cannon_right_purple>
+	
+	<cannon_up_purple path="objects/SpekioToolbox/cannons/cannonPurple/" start="on">
+		<Center />
+		<Loop id="on" path="cannon_up_on" frames="0" />
+		<Loop id="off" path="cannon_up_off" frames="0" />
+	</cannon_up_purple>
+	
+	<cannon_down_purple path="objects/SpekioToolbox/cannons/cannonPurple/" start="on">
+		<Center />
+		<Loop id="on" path="cannon_down_on" frames="0" />
+		<Loop id="off" path="cannon_down_off" frames="0" />
+	</cannon_down_purple>
+	
+	<cannon_left_green path="objects/SpekioToolbox/cannons/cannonGreen/" start="on">
+		<Center />
+		<Loop id="on" path="cannon_left_on" frames="0" />
+		<Loop id="off" path="cannon_left_off" frames="0" />
+	</cannon_left_green>
+	
+	<cannon_right_green path="objects/SpekioToolbox/cannons/cannonGreen/" start="on">
+		<Center />
+		<Loop id="on" path="cannon_right_on" frames="0" />
+		<Loop id="off" path="cannon_right_off" frames="0" />
+	</cannon_right_green>
+	
+	<cannon_up_green path="objects/SpekioToolbox/cannons/cannonGreen/" start="on">
+		<Center />
+		<Loop id="on" path="cannon_up_on" frames="0" />
+		<Loop id="off" path="cannon_up_off" frames="0" />
+	</cannon_up_green>
+	
+	<cannon_down_green path="objects/SpekioToolbox/cannons/cannonGreen/" start="on">
+		<Center />
+		<Loop id="on" path="cannon_down_on" frames="0" />
+		<Loop id="off" path="cannon_down_off" frames="0" />
+	</cannon_down_green>
+	
+	
+	<!--Projectiles-->
+	<badeline_projectile_red path="objects/SpekioToolbox/projectiles/badelineShotRed/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-12"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="0-3" goto="end"/>
+		<Loop id="end" path="projectile" frames="3"/>
+	</badeline_projectile_red>
+	
+	<badeline_projectile_blue path="objects/SpekioToolbox/projectiles/badelineShotBlue/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-12"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="0-3" goto="end"/>
+		<Loop id="end" path="projectile" frames="3"/>
+	</badeline_projectile_blue>
+	
+	<badeline_projectile_green path="objects/SpekioToolbox/projectiles/badelineShotGreen/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-12"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="0-3" goto="end"/>
+		<Loop id="end" path="projectile" frames="3"/>
+	</badeline_projectile_green>
+	
+	<badeline_projectile_yellow path="objects/SpekioToolbox/projectiles/badelineShotYellow/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-12"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="0-3" goto="end"/>
+		<Loop id="end" path="projectile" frames="3"/>
+	</badeline_projectile_yellow>
+	
+	<badeline_projectile_gray path="objects/SpekioToolbox/projectiles/badelineShotGray/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-12"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="0-3" goto="end"/>
+		<Loop id="end" path="projectile" frames="3"/>
+	</badeline_projectile_gray>
+	
+	<badeline_projectile_purple path="objects/SpekioToolbox/projectiles/badelineShotPurple/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-12"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="0-3" goto="end"/>
+		<Loop id="end" path="projectile" frames="3"/>
+	</badeline_projectile_purple>
+	
+	
+	<simple_projectile_red path="objects/SpekioToolbox/projectiles/simpleShotRed/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-12"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="0-3" goto="end"/>
+		<Loop id="end" path="projectile" frames="3"/>
+	</simple_projectile_red>
+	
+	<simple_projectile_blue path="objects/SpekioToolbox/projectiles/simpleShotBlue/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-12"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="0-3" goto="end"/>
+		<Loop id="end" path="projectile" frames="3"/>
+	</simple_projectile_blue>
+	
+	<simple_projectile_green path="objects/SpekioToolbox/projectiles/simpleShotGreen/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-12"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="0-3" goto="end"/>
+		<Loop id="end" path="projectile" frames="3"/>
+	</simple_projectile_green>
+	
+	<simple_projectile_yellow path="objects/SpekioToolbox/projectiles/simpleShotYellow/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-12"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="0-3" goto="end"/>
+		<Loop id="end" path="projectile" frames="3"/>
+	</simple_projectile_yellow>
+	
+	<simple_projectile_gray path="objects/SpekioToolbox/projectiles/simpleShotGray/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-12"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="0-3" goto="end"/>
+		<Loop id="end" path="projectile" frames="3"/>
+	</simple_projectile_gray>
+	
+	<simple_projectile_purple path="objects/SpekioToolbox/projectiles/simpleShotPurple/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-12"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="0-3" goto="end"/>
+		<Loop id="end" path="projectile" frames="3"/>
+	</simple_projectile_purple>
+	
+	<ring_projectile_orange path="objects/SpekioToolbox/projectiles/ringShotOrange/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-5" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="6-14"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="15-18" goto="end"/>
+		<Loop id="end" path="projectile" frames="18"/>
+	</ring_projectile_orange>	
+	
+	<ring_projectile_pink path="objects/SpekioToolbox/projectiles/ringShotPink/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-5" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="6-14"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="15-18" goto="end"/>
+		<Loop id="end" path="projectile" frames="18"/>
+	</ring_projectile_pink>
+	
+	<ring_projectile_green path="objects/SpekioToolbox/projectiles/ringShotGreen/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-5" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="6-14"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="15-18" goto="end"/>
+		<Loop id="end" path="projectile" frames="18"/>
+	</ring_projectile_green>
+	
+	<ring_projectile_red path="objects/SpekioToolbox/projectiles/ringShotRed/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-5" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="6-14"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="15-18" goto="end"/>
+		<Loop id="end" path="projectile" frames="18"/>
+	</ring_projectile_red>
+	
+	<ring_projectile_blue path="objects/SpekioToolbox/projectiles/ringShotBlue/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-5" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="6-14"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="15-18" goto="end"/>
+		<Loop id="end" path="projectile" frames="18"/>
+	</ring_projectile_blue>
+	
+	<ring_projectile_gray path="objects/SpekioToolbox/projectiles/ringShotGray/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-5" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="6-14"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="15-18" goto="end"/>
+		<Loop id="end" path="projectile" frames="18"/>
+	</ring_projectile_gray>
+	
+	<fireball_projectile_yellow path="objects/SpekioToolbox/projectiles/fireballShotYellow/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-9"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="10-13" goto="end"/>
+		<Loop id="end" path="projectile" frames="13"/>
+	</fireball_projectile_yellow>
+	
+	<fireball_projectile_red path="objects/SpekioToolbox/projectiles/fireballShotRed/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-9"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="10-13" goto="end"/>
+		<Loop id="end" path="projectile" frames="13"/>
+	</fireball_projectile_red>
+	
+	<fireball_projectile_purple path="objects/SpekioToolbox/projectiles/fireballShotPurple/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-9"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="10-13" goto="end"/>
+		<Loop id="end" path="projectile" frames="13"/>
+	</fireball_projectile_purple>
+	
+	<fireball_projectile_green path="objects/SpekioToolbox/projectiles/fireballShotGreen/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-9"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="10-13" goto="end"/>
+		<Loop id="end" path="projectile" frames="13"/>
+	</fireball_projectile_green>
+	
+	<fireball_projectile_gray path="objects/SpekioToolbox/projectiles/fireballShotGray/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-9"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="10-13" goto="end"/>
+		<Loop id="end" path="projectile" frames="13"/>
+	</fireball_projectile_gray>
+	
+	<fireball_projectile_blue path="objects/SpekioToolbox/projectiles/fireballShotBlue/" start="charge">
+		<Justify x=".5" y=".5" />
+		<Anim id="charge" path="projectile" delay="0.06" frames="0-3" goto="loop"/>
+		<Loop id="loop" path="projectile" delay="0.06" frames="4-9"/>
+		<Anim id="destroy" path="projectile" delay="0.06" frames="10-13" goto="end"/>
+		<Loop id="end" path="projectile" frames="13"/>
+	</fireball_projectile_blue>
+	
+	<!--Laser Turrets-->
+	<laser_turret_red path="objects/SpekioToolbox/laserTurrets/laserTurretRed/" start="on">
+		<Center />
+		<Loop id="on" path="laserTurret_on" frames="0" />
+		<Loop id="off" path="laserTurret_off" frames="0" />
+	</laser_turret_red>
+	
+	<laser_turret_charge_red path="objects/SpekioToolbox/laserTurrets/laserTurretRed/" start="idle">
+		<Justify x=".5" y=".5" />
+		<Loop id="idle" path="charge" delay="0.06" frames="0"/>
+		<Anim id="attackBegin" path="charge" delay="0.06" frames="1-14" goto="attackAim"/>
+		<Anim id="attackAim" path="charge" delay="0.06" frames="15-25" goto="attackAim"/>
+		<Anim id="attackLock" path="charge" delay="0.06" frames="26-36" goto="attackLock"/>
+	</laser_turret_charge_red>
+	
+	<laser_turret_blue path="objects/SpekioToolbox/laserTurrets/laserTurretBlue/" start="on">
+		<Center />
+		<Loop id="on" path="laserTurret_on" frames="0" />
+		<Loop id="off" path="laserTurret_off" frames="0" />
+	</laser_turret_blue>
+	
+	<laser_turret_charge_blue path="objects/SpekioToolbox/laserTurrets/laserTurretBlue/" start="idle">
+		<Justify x=".5" y=".5" />
+		<Loop id="idle" path="charge" delay="0.06" frames="0"/>
+		<Anim id="attackBegin" path="charge" delay="0.06" frames="1-14" goto="attackAim"/>
+		<Anim id="attackAim" path="charge" delay="0.06" frames="15-25" goto="attackAim"/>
+		<Anim id="attackLock" path="charge" delay="0.06" frames="26-36" goto="attackLock"/>
+	</laser_turret_charge_blue>
+	
+	<laser_turret_green path="objects/SpekioToolbox/laserTurrets/laserTurretGreen/" start="on">
+		<Center />
+		<Loop id="on" path="laserTurret_on" frames="0" />
+		<Loop id="off" path="laserTurret_off" frames="0" />
+	</laser_turret_green>
+	
+	<laser_turret_charge_green path="objects/SpekioToolbox/laserTurrets/laserTurretGreen/" start="idle">
+		<Justify x=".5" y=".5" />
+		<Loop id="idle" path="charge" delay="0.06" frames="0"/>
+		<Anim id="attackBegin" path="charge" delay="0.06" frames="1-14" goto="attackAim"/>
+		<Anim id="attackAim" path="charge" delay="0.06" frames="15-25" goto="attackAim"/>
+		<Anim id="attackLock" path="charge" delay="0.06" frames="26-36" goto="attackLock"/>
+	</laser_turret_charge_green>
+	
+	<laser_turret_gray path="objects/SpekioToolbox/laserTurrets/laserTurretGray/" start="on">
+		<Center />
+		<Loop id="on" path="laserTurret_on" frames="0" />
+		<Loop id="off" path="laserTurret_off" frames="0" />
+	</laser_turret_gray>
+	
+	<laser_turret_charge_gray path="objects/SpekioToolbox/laserTurrets/laserTurretGray/" start="idle">
+		<Justify x=".5" y=".5" />
+		<Loop id="idle" path="charge" delay="0.06" frames="0"/>
+		<Anim id="attackBegin" path="charge" delay="0.06" frames="1-14" goto="attackAim"/>
+		<Anim id="attackAim" path="charge" delay="0.06" frames="15-25" goto="attackAim"/>
+		<Anim id="attackLock" path="charge" delay="0.06" frames="26-36" goto="attackLock"/>
+	</laser_turret_charge_gray>
+	
+	<laser_turret_charge_purple path="objects/SpekioToolbox/laserTurrets/laserTurretPurple/" start="idle">
+		<Justify x=".5" y=".5" />
+		<Loop id="idle" path="charge" delay="0.06" frames="0"/>
+		<Anim id="attackBegin" path="charge" delay="0.06" frames="1-14" goto="attackAim"/>
+		<Anim id="attackAim" path="charge" delay="0.06" frames="15-25" goto="attackAim"/>
+		<Anim id="attackLock" path="charge" delay="0.06" frames="26-36" goto="attackLock"/>
+	</laser_turret_charge_purple>
+	
+	<laser_turret_purple path="objects/SpekioToolbox/laserTurrets/laserTurretPurple/" start="on">
+		<Center />
+		<Loop id="on" path="laserTurret_on" frames="0" />
+		<Loop id="off" path="laserTurret_off" frames="0" />
+	</laser_turret_purple>
+	
+	<laser_turret_yellow path="objects/SpekioToolbox/laserTurrets/laserTurretYellow/" start="on">
+		<Center />
+		<Loop id="on" path="laserTurret_on" frames="0" />
+		<Loop id="off" path="laserTurret_off" frames="0" />
+	</laser_turret_yellow>
+	
+	<laser_turret_charge_yellow path="objects/SpekioToolbox/laserTurrets/laserTurretYellow/" start="idle">
+		<Justify x=".5" y=".5" />
+		<Loop id="idle" path="charge" delay="0.06" frames="0"/>
+		<Anim id="attackBegin" path="charge" delay="0.06" frames="1-14" goto="attackAim"/>
+		<Anim id="attackAim" path="charge" delay="0.06" frames="15-25" goto="attackAim"/>
+		<Anim id="attackLock" path="charge" delay="0.06" frames="26-36" goto="attackLock"/>
+	</laser_turret_charge_yellow>
+	
+	
+	<!--Lasers-->
+	<badeline_beam_red path="objects/SpekioToolbox/projectiles/badelineBeamRed/" start="charge">
+		<Justify x="0" y=".5" />
+		<Loop id="charge" path="beam" delay="0.06" frames="0-13"/>
+		<Anim id="lock" path="beam" delay="0.03" frames="14-25"/>
+		<Anim id="shoot" path="beam" delay="0.04" frames="26-36"/>
+	</badeline_beam_red>
+
+	<badeline_beam_start_red path="objects/SpekioToolbox/projectiles/badelineBeamRed/" start="shoot">
+		<Justify x="0" y=".5" />
+		<Anim id="shoot" path="beamStart" delay="0.06"/>
+	</badeline_beam_start_red>
+
+	<badeline_beam_blue path="objects/SpekioToolbox/projectiles/badelineBeamBlue/" start="charge">
+		<Justify x="0" y=".5" />
+		<Loop id="charge" path="beam" delay="0.06" frames="0-13"/>
+		<Anim id="lock" path="beam" delay="0.03" frames="14-25"/>
+		<Anim id="shoot" path="beam" delay="0.04" frames="26-36"/>
+	</badeline_beam_blue>
+
+	<badeline_beam_start_blue path="objects/SpekioToolbox/projectiles/badelineBeamBlue/" start="shoot">
+		<Justify x="0" y=".5" />
+		<Anim id="shoot" path="beamStart" delay="0.06"/>
+	</badeline_beam_start_blue>
+	
+	<badeline_beam_green path="objects/SpekioToolbox/projectiles/badelineBeamGreen/" start="charge">
+		<Justify x="0" y=".5" />
+		<Loop id="charge" path="beam" delay="0.06" frames="0-13"/>
+		<Anim id="lock" path="beam" delay="0.03" frames="14-25"/>
+		<Anim id="shoot" path="beam" delay="0.04" frames="26-36"/>
+	</badeline_beam_green>
+
+	<badeline_beam_start_green path="objects/SpekioToolbox/projectiles/badelineBeamGreen/" start="shoot">
+		<Justify x="0" y=".5" />
+		<Anim id="shoot" path="beamStart" delay="0.06"/>
+	</badeline_beam_start_green>
+	
+	<badeline_beam_gray path="objects/SpekioToolbox/projectiles/badelineBeamGray/" start="charge">
+		<Justify x="0" y=".5" />
+		<Loop id="charge" path="beam" delay="0.06" frames="0-13"/>
+		<Anim id="lock" path="beam" delay="0.03" frames="14-25"/>
+		<Anim id="shoot" path="beam" delay="0.04" frames="26-36"/>
+	</badeline_beam_gray>
+
+	<badeline_beam_start_gray path="objects/SpekioToolbox/projectiles/badelineBeamGray/" start="shoot">
+		<Justify x="0" y=".5" />
+		<Anim id="shoot" path="beamStart" delay="0.06"/>
+	</badeline_beam_start_gray>
+	
+	<badeline_beam_purple path="objects/SpekioToolbox/projectiles/badelineBeamPurple/" start="charge">
+		<Justify x="0" y=".5" />
+		<Loop id="charge" path="beam" delay="0.06" frames="0-13"/>
+		<Anim id="lock" path="beam" delay="0.03" frames="14-25"/>
+		<Anim id="shoot" path="beam" delay="0.04" frames="26-36"/>
+	</badeline_beam_purple>
+
+	<badeline_beam_start_purple path="objects/SpekioToolbox/projectiles/badelineBeamPurple/" start="shoot">
+		<Justify x="0" y=".5" />
+		<Anim id="shoot" path="beamStart" delay="0.06"/>
+	</badeline_beam_start_purple>
+	
+	<badeline_beam_yellow path="objects/SpekioToolbox/projectiles/badelineBeamYellow/" start="charge">
+		<Justify x="0" y=".5" />
+		<Loop id="charge" path="beam" delay="0.06" frames="0-13"/>
+		<Anim id="lock" path="beam" delay="0.03" frames="14-25"/>
+		<Anim id="shoot" path="beam" delay="0.04" frames="26-36"/>
+	</badeline_beam_yellow>
+
+	<badeline_beam_start_yellow path="objects/SpekioToolbox/projectiles/badelineBeamYellow/" start="shoot">
+		<Justify x="0" y=".5" />
+		<Anim id="shoot" path="beamStart" delay="0.06"/>
+	</badeline_beam_start_yellow>
+	
+	
+	<!--AimingCannonss-->
+	<aiming_cannon_city path="objects/SpekioToolbox/aimingCannons/city/" start="on">
+		<Center />
+		<Loop id="on" path="aimingcannon_on" frames="0" />
+		<Loop id="off" path="aimingcannon_off" frames="0" />
+	</aiming_cannon_city>
+	
+	<aiming_cannon_gunbarrel_city path="objects/SpekioToolbox/aimingCannons/city/" start="a">
+		<Center />
+		<Loop id="a" path="gunbarrel_a" frames="0" />
+		<Loop id="b" path="gunbarrel_b" frames="0" />
+		<Loop id="c" path="gunbarrel_c" frames="0" />
+	</aiming_cannon_gunbarrel_city>
+	
+	<aiming_cannon_moon path="objects/SpekioToolbox/aimingCannons/moon/" start="on">
+		<Center />
+		<Loop id="on" path="aimingcannon_on" frames="0" />
+		<Loop id="off" path="aimingcannon_off" frames="0" />
+	</aiming_cannon_moon>
+	
+	<aiming_cannon_gunbarrel_moon path="objects/SpekioToolbox/aimingCannons/moon/" start="a">
+		<Center />
+		<Loop id="a" path="gunbarrel_a" frames="0" />
+		<Loop id="b" path="gunbarrel_b" frames="0" />
+		<Loop id="c" path="gunbarrel_c" frames="0" />
+	</aiming_cannon_gunbarrel_moon>
+	
+	<aiming_cannon_moon2 path="objects/SpekioToolbox/aimingCannons/moon2/" start="on">
+		<Center />
+		<Loop id="on" path="aimingcannon_on" frames="0" />
+		<Loop id="off" path="aimingcannon_off" frames="0" />
+	</aiming_cannon_moon2>
+	
+	<aiming_cannon_gunbarrel_moon2 path="objects/SpekioToolbox/aimingCannons/moon2/" start="a">
+		<Center />
+		<Loop id="a" path="gunbarrel_a" frames="0" />
+		<Loop id="b" path="gunbarrel_b" frames="0" />
+		<Loop id="c" path="gunbarrel_c" frames="0" />
+	</aiming_cannon_gunbarrel_moon2>
+	
+		<!--BulletGenerator-->
+	<bullet_generator_retro path="objects/SpekioToolbox/bulletGenerators/retro/" start="on">
+		<Center />
+		<Loop id="on" path="bulletGenerator_on" frames="0" />
+		<Loop id="off" path="bulletGenerator_off" frames="0" />
+	</bullet_generator_retro>
+	
+	<bullet_generator_wood path="objects/SpekioToolbox/bulletGenerators/wood/" start="on">
+		<Center />
+		<Loop id="on" path="bulletGenerator_on" frames="0" />
+		<Loop id="off" path="bulletGenerator_off" frames="0" />
+	</bullet_generator_wood>
+	
+	<bullet_generator_ice path="objects/SpekioToolbox/bulletGenerators/ice/" start="on">
+		<Center />
+		<Loop id="on" path="bulletGenerator_on" frames="0" />
+		<Loop id="off" path="bulletGenerator_off" frames="0" />
+	</bullet_generator_ice>
+	
+	<bullet_generator_fire path="objects/SpekioToolbox/bulletGenerators/fire/" start="on">
+		<Center />
+		<Loop id="on" path="bulletGenerator_on" frames="0" />
+		<Loop id="off" path="bulletGenerator_off" frames="0" />
+	</bullet_generator_fire>
+</Sprites>
