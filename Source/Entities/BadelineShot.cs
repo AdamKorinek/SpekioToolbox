@@ -38,6 +38,7 @@ public class BadelineShot : Entity
 	public float timeToLive = -1;
 	public bool hasTimeToLive;
 	public const float cantKillAlpha = 0.2f;
+	public bool disableShotOutline;
 	//private static long idcount = 0;
 	//private  long id;
 
@@ -79,6 +80,7 @@ public class BadelineShot : Entity
 		collideParent = true;
 		anchor = Position = parent.Center+offset;
 		disableShotParticles = parent.disableShotParticles;
+		disableShotOutline = parent.disableShotOutline;
 		curveStrength = parent.curveStrength;
 		moveSpeedMultiplier = parent.shotSpeed;
 		if (this.targetNode == -1)
@@ -554,32 +556,35 @@ public class BadelineShot : Entity
 				}
 			}
 		}
-
-
 	}
 
 	public override void Render()
 	{
-		Color color = sprite.Color;
-		Vector2 position = sprite.Position;
-		if (cantKillTimer>0) {
-			sprite.Color = Color.Black*(cantKillAlpha/4f);
-
-		}
-		else
+		if (!disableShotOutline)
 		{
-			sprite.Color = Color.Black;
-		}
-		sprite.Position = position + new Vector2(-1f, 0f);
-		sprite.Render();
-		sprite.Position = position + new Vector2(1f, 0f);
-		sprite.Render();
-		sprite.Position = position + new Vector2(0f, -1f);
-		sprite.Render();
-		sprite.Position = position + new Vector2(0f, 1f);
-		sprite.Render();
-		sprite.Color = color;
-		sprite.Position = position;
+            Color color = sprite.Color;
+            Vector2 position = sprite.Position;
+            if (cantKillTimer > 0)
+            {
+                sprite.Color = Color.Black * (cantKillAlpha / 4f);
+
+            }
+            else
+            {
+                sprite.Color = Color.Black;
+            }
+            sprite.Position = position + new Vector2(-1f, 0f);
+            sprite.Render();
+            sprite.Position = position + new Vector2(1f, 0f);
+            sprite.Render();
+            sprite.Position = position + new Vector2(0f, -1f);
+            sprite.Render();
+            sprite.Position = position + new Vector2(0f, 1f);
+            sprite.Render();
+            sprite.Color = color;
+            sprite.Position = position;
+        }
+
 		base.Render();
 	}
 

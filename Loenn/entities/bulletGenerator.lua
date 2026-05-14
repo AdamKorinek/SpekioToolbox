@@ -78,12 +78,13 @@ bulletGenerator.placements = {
 		curveStrength = 0,
 		timeToLive = -1,
 		harmlessTimer = 0,
-		depth = 2000;
+		depth = 2000,
+		disableShotOutline = false;
     }
 }
 
 bulletGenerator.fieldOrder = {"x", "y", "cooldown", "timeOffset", "shotStyle", 
-"shotSpeed", "toggleFlag", "attachDirection", "trajectory", "shotSequence", "cannonStyle", "angleOffset", "curveStrength", "timeToLive", "harmlessTimer", "depth", "moveTargetWithCannon","silent", "startActivated", "shotCollision", "showSprite", "disableShotParticles"}
+"shotSpeed", "toggleFlag", "attachDirection", "trajectory", "shotSequence", "cannonStyle", "angleOffset", "curveStrength", "timeToLive", "harmlessTimer", "depth", "moveTargetWithCannon","silent", "startActivated", "shotCollision", "showSprite", "disableShotParticles", "disableShotOutline"}
 
 bulletGenerator.nodeLimits = {0, -1}
 bulletGenerator.nodeVisibility = "selected"

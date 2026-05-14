@@ -67,11 +67,12 @@ aimingCannon.placements = {
 		disableShotParticles = false,
 		curveStrength = 0,
 		timeToLive = -1,
-		harmlessTimer = 0;
+		harmlessTimer = 0,
+		disableShotOutline = false;
     }
 }
 
-aimingCannon.fieldOrder = {"x", "y", "cooldown", "timeOffset", "cannonStyle", "shotStyle", "shotSpeed", "toggleFlag", "trajectory", "curveStrength", "timeToLive", "harmlessTimer", "attachDirection","startActivated", "silent", "shotCollision","moveTargetWithCannon","disableShotParticles"}
+aimingCannon.fieldOrder = {"x", "y", "cooldown", "timeOffset", "cannonStyle", "shotStyle", "shotSpeed", "toggleFlag", "trajectory", "curveStrength", "timeToLive", "harmlessTimer", "attachDirection","startActivated", "silent", "shotCollision","moveTargetWithCannon","disableShotParticles","disableShotOutline"}
 
 aimingCannon.nodeLimits = {0, 1}
 aimingCannon.nodeVisibility = "selected"

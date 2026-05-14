@@ -67,11 +67,12 @@ cannon.placements = {
 		disableShotParticles = false,
 		curveStrength = 0,
 		timeToLive = -1,
-		harmlessTimer = 0;
+		harmlessTimer = 0,
+		disableShotOutline = false;
     }
 }
 
-cannon.fieldOrder = {"x", "y", "cooldown", "timeOffset", "direction", "cannonStyle", "shotStyle", "shotSpeed", "toggleFlag", "trajectory", "curveStrength", "timeToLive", "harmlessTimer","attachToSolid", "startActivated", "shotCollision", "silent", "disableShotParticles"}
+cannon.fieldOrder = {"x", "y", "cooldown", "timeOffset", "direction", "cannonStyle", "shotStyle", "shotSpeed", "toggleFlag", "trajectory", "curveStrength", "timeToLive", "harmlessTimer","attachToSolid", "startActivated", "shotCollision", "silent", "disableShotParticles", "disableShotOutline"}
 
 function cannon.sprite(room, entity)
 	local sprite

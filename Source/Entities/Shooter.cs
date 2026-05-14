@@ -42,6 +42,7 @@ public class Shooter : Solid
 	public int shotDepth;
 	public float timeToLive = -1f;
 	public float cantKillTimer = 0f;
+	public bool disableShotOutline = false;
 
 	public Shooter(EntityData data, Vector2 offset, float height, float width, bool safe) : base(offset, height, width, safe)
 	{
@@ -72,6 +73,7 @@ public class Shooter : Solid
 		angleOffset = data.Float("angleOffset");
 		curveStrength = data.Float("curveStrength");
 		cantKillTimer = data.Float("harmlessTimer");
+        disableShotOutline = data.Bool("disableShotOutline");
 		//Logger.Log("SPEKIOTOOLBOX.Shooter", "cantKillTimer="+ cantKillTimer);
 		if (data.Has("timeToLive")) { 
 			timeToLive = data.Float("timeToLive");
